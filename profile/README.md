@@ -1,7 +1,7 @@
 # wronai
 
 [![Organization](https://img.shields.io/badge/GitHub-wronai-black.svg)](https://github.com/wronai)
-[![Projects](https://img.shields.io/badge/projects-69-blue.svg)](https://github.com/wronai?tab=repositories)
+[![Projects](https://img.shields.io/badge/projects-68-blue.svg)](https://github.com/wronai?tab=repositories)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Ekosystem narzędzi AI-first dla programistów — automatyzacja, LLM, DevOps i przetwarzanie języka naturalnego.
@@ -47,7 +47,6 @@ Ekosystem narzędzi AI-first dla programistów — automatyzacja, LLM, DevOps i 
 | [formagent](https://github.com/wronai/formagent) · [www](https://wronai.github.io/formagent/) | Automated form filling and job application tool | JavaScript |
 | [formap](https://github.com/wronai/formap) · [www](https://wronai.github.io/formap/) | Formap | Python |
 | [fraq](https://github.com/wronai/fraq) · [www](https://wronai.github.io/fraq/) | Fractal Query Data Library — model data as infinite, self-similar fractal structures | HTML |
-| [getv](https://github.com/wronai/getv) · [www](https://wronai.github.io/getv/) | Universal .env variable manager — read, write, encrypt, delegate across services and devices | Python |
 | [git2wp](https://github.com/wronai/git2wp) · [www](https://wronai.github.io/git2wp/) | Backend dla automatycznego generowania i publikowania artykułów WordPress na podstawie aktywności Git | JavaScript |
 | [go-forward-llm](https://github.com/wronai/go-forward-llm) · [www](https://wronai.github.io/go-forward-llm/) | Go Forward Llm | PowerShell |
 | [gollm](https://github.com/wronai/gollm) · [www](https://wronai.github.io/gollm/) | Go Learn, Lead, Master! - Inteligentny system kontroli jakości kodu z integracją LLM | Python |
@@ -92,7 +91,7 @@ Ekosystem narzędzi AI-first dla programistów — automatyzacja, LLM, DevOps i 
 
 ## Statystyki
 
-- **Łącznie projektów**: 68
+- **Łącznie projektów**: 67
 - **Strony projektów**: `https://wronai.github.io/<repo>/`
 
 _Ostatnia aktualizacja: 2026-12-05_
