@@ -26,12 +26,12 @@ Ekosystem narzędzi AI-first dla programistów — automatyzacja, LLM, DevOps i 
 | [assistant](https://github.com/wronai/assistant) · [www](https://wronai.github.io/assistant/) | Assistant | — |
 | [beepload](https://github.com/wronai/beepload) · [www](https://wronai.github.io/beepload/) | Beepload | HTML |
 | [captcha](https://github.com/wronai/captcha) · [www](https://wronai.github.io/captcha/) | Captcha | HTML |
-| [clonebox](https://github.com/wronai/clonebox) · [www](https://wronai.github.io/clonebox/) | Clone your workstation environment to an isolated VM with selective apps, paths and services | Python |
+| [clonebox](https://github.com/wronai/clonebox) · [www](https://wronai.github.io/clonebox/) | Clonebox | Python |
 | [codereview](https://github.com/wronai/codereview) · [www](https://wronai.github.io/codereview/) | CodeReview.pl — Desktop mentoring tool with Docker VM, screen sharing, remote terminal and chat | JavaScript |
 | [contract](https://github.com/wronai/contract) · [www](https://wronai.github.io/contract/) | Reclapp - AI-Native Declarative Platform for autonomous B2B applications with causal reasoning, 8-stage validation pipeline, and… | TypeScript |
 | [coresifu](https://github.com/wronai/coresifu) · [www](https://wronai.github.io/coresifu/) | Coresifu | Python |
 | [coreskill](https://github.com/wronai/coreskill) · [www](https://wronai.github.io/coreskill/) | Coreskill | Python |
-| [devix](https://github.com/wronai/devix) · [www](https://wronai.github.io/devix/) | Automated development and code repair system with enhanced analysis capabilities | Python |
+| [devix](https://github.com/wronai/devix) · [www](https://wronai.github.io/devix/) | Devix | Python |
 | [docker-platform](https://github.com/wronai/docker-platform) · [www](https://wronai.github.io/docker-platform/) | Media Vault Project Explorer | Go |
 | [dockevos](https://github.com/wronai/dockevos) · [www](https://wronai.github.io/dockevos/) | Dockevos | Python |
 | [dockfra](https://github.com/wronai/dockfra) · [www](https://wronai.github.io/dockfra/) | Dockfra | Python |
@@ -67,7 +67,7 @@ Ekosystem narzędzi AI-first dla programistów — automatyzacja, LLM, DevOps i 
 | [ocr](https://github.com/wronai/ocr) · [www](https://wronai.github.io/ocr/) | Advanced PDF OCR processing with AI-powered text extraction and selectable text overlays | Python |
 | [ollama](https://github.com/wronai/ollama) · [www](https://wronai.github.io/ollama/) | Ollama | Shell |
 | [projektor](https://github.com/wronai/projektor) · [www](https://wronai.github.io/projektor/) | LLM-orchestrated project management with DevOps automation for iterative development | Python |
-| [proxeen](https://github.com/wronai/proxeen) · [www](https://wronai.github.io/proxeen/) | Proxeen — AI Desktop Assistant with real-time screen analysis, voice recognition, and window context awareness. | Python |
+| [proxeen](https://github.com/wronai/proxeen) · [www](https://wronai.github.io/proxeen/) | Proxeen | Python |
 | [quality](https://github.com/wronai/quality) · [www](https://wronai.github.io/quality/) | Automatic code quality enforcement at interpreter level | Python |
 | [rag1](https://github.com/wronai/rag1) · [www](https://wronai.github.io/rag1/) | Rag1 | Python |
 | [shapi](https://github.com/wronai/shapi) · [www](https://wronai.github.io/shapi/) | Shapi | HTML |
@@ -94,4 +94,4 @@ Ekosystem narzędzi AI-first dla programistów — automatyzacja, LLM, DevOps i 
 - **Łącznie projektów**: 67
 - **Strony projektów**: `https://wronai.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-21_
+_Ostatnia aktualizacja: 2026-12-22_
